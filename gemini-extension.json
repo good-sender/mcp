@@ -1,6 +1,6 @@
 {
   "name": "goodsender",
-  "version": "0.9.2",
+  "version": "0.10.0",
   "description": "Publish blog posts, send newsletters and emails from Gemini CLI, Claude, Codex and ChatGPT.",
   "mcpServers": {
     "goodsender": {
